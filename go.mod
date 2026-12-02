@@ -10,7 +10,7 @@ require (
 	github.com/fluxcd/pkg/apis/meta v1.40.0
 	github.com/fluxcd/source-controller/api v1.10.2
 	github.com/go-logr/logr v1.4.4
-	github.com/openmcp-project/controller-utils v0.34.0
+	github.com/openmcp-project/controller-utils v0.35.0
 	github.com/openmcp-project/openmcp-operator/api v1.4.5
 	github.com/openmcp-project/openmcp-operator/lib v1.4.5
 	github.com/openmcp-project/platform-service-gateway/api v0.2.9
@@ -72,7 +72,7 @@ require (
 	github.com/prometheus/client_model v0.6.3 // indirect
 	github.com/prometheus/common v0.72.1 // indirect
 	github.com/prometheus/procfs v0.22.0 // indirect
-	github.com/spf13/pflag v1.0.10 // indirect
+	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/contrib/bridges/otelzap v0.21.0 // indirect
